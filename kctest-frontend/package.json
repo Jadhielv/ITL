@@ -103,12 +103,22 @@
     "source-map-js": "^1.2.2",
     "shell-quote": "^1.11.0",
     "editorconfig": {
-      "minimatch": "^9.0.7",
-      "brace-expansion": "^2.1.7"
+      "minimatch": "^11.0.8",
+      "brace-expansion": "^5.0.12"
     },
     "js-beautify": {
-      "minimatch": "^9.0.7",
-      "brace-expansion": "^2.1.7"
+      "minimatch": "^11.0.8",
+      "brace-expansion": "^5.0.12"
+    },
+    "glob": {
+      ".": "^14.0.6",
+      "minimatch": "^11.0.8",
+      "brace-expansion": "^5.0.12"
+    },
+    "test-exclude": {
+      ".": "^7.0.2",
+      "minimatch": "^11.0.8",
+      "brace-expansion": "^5.0.12"
     },
     "ajv-formats": {
       "ajv": "^8.17.1"
@@ -145,7 +155,8 @@
     "postcss-modules-scope": {
       "postcss-selector-parser": "^7.1.6"
     },
-    "websocket-driver": ">=0.8.3"
+    "websocket-driver": ">=0.8.3",
+    "css-what": "^8.1.0"
   },
   "engines": {
     "node": ">= 18.0.0",
